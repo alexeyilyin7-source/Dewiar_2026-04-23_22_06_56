@@ -1,0 +1,9 @@
+| Компонент | Вес | Значение | Вклад |
+| ------- | ------- | ------- | ------- |
+| teacher_conflict | 1000 | 2 | 2000 |
+| group_conflict | 1000 | 1 | 1000 |
+| auditorium_conflict | 1000 | 0 | 0 |
+| auditorium_mismatch | 200 | 1 | 200 |
+| windows | 50 | 0 | 0 |
+| load_imbalance | 30 | 12,4 | 372 |
+| ИТОГО | – | – | 3572 |
